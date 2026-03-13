@@ -1,4 +1,19 @@
-## Hi there 👋
+# Olá! Eu sou a Karina 👋
+
+🎓 Graduanda em Tecnologia em Gestão Empresarial  
+💻 Estudante do curso técnico em Desenvolvimento de Sistemas  
+🚀 Aprendendo programação e tecnologia  
+🌎 Interesse em dados, tecnologia e desenvolvimento.
+
+## 🚀 Tecnologias que estou aprendendo
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karina-santos-de-souza-349848220/)
 
 <!--
 **karinassouza/karinassouza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
