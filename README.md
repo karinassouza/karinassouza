@@ -1,11 +1,11 @@
-# Olá! Eu sou a Karina 👋
+**Olá! Eu sou a Karina** 👋
 
 🎓 Graduanda em Tecnologia em Gestão Empresarial  
 💻 Estudante do curso técnico em Desenvolvimento de Sistemas  
 🚀 Aprendendo programação e tecnologia  
 🌎 Interesse em dados, tecnologia e desenvolvimento.
 
-## 🚀 Tecnologias que estou aprendendo
+🚀 **Tecnologias que estou aprendendo**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
@@ -13,7 +13,7 @@
 
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## 📫 Contato
+📫 **Contato**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karina-santos-de-souza-349848220/)
 
